@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f9fbff">
+<title>DrCom 校园网助手 · 吉林大学校园网客户端 | ZincGluxx</title>
+<meta name="description" content="面向吉林大学的开源校园网桌面客户端。自动登录、断线重连、余额估算和网络诊断。下载 Windows、macOS、Linux 安装包或命令行工具。">
+<link rel="canonical" href="https://zincgluxx.github.io/drcom/">
+<link rel="icon" href="./icon.png">
+<link rel="stylesheet" href="./site.css">
+<script src="./site.js" defer></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 4l9-1v8H1zm11-1.3L23 1v10H12zM1 13h9v8l-9-1zm11 0h11v10l-11-1.7z"/></symbol>
+<symbol id="mac" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.8 0c.2 2.8-2.3 5.7-5.2 5.6C12.5 2.8 15 0 17.8 0zM21 8c-4 2.4-3.7 7.1.6 9-1.1 2.9-3.3 6.6-5.6 6.6-1.5 0-2.3-1-4.1-1s-2.8 1-4 1C4.8 23.6 1 16.7 2 11c.5-3.1 3-5.3 6.1-5.3 1.8 0 2.9 1.1 4.2 1.1 2.6 0 5.1-3 8.7 1.2z"/></symbol>
+<symbol id="linux" viewBox="0 0 24 24"><rect x="1.5" y="3" width="21" height="18" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/></symbol>
+</defs></svg>
+<header><nav class="wrap"><a class="brand" href="./"><img src="./icon.png" alt="" width="36" height="36">DrCom<span>校园网助手</span></a>
+<div class="links"><a href="#download">下载</a><a href="#guide">使用指南</a><a href="/">博客</a><a class="repo" href="https://github.com/ZincGluxx/drcom-rs">GitHub <svg><use href="#out"/></svg></a></div></nav></header>
+<main>
+<section class="hero"><div class="wrap intro">
+<div class="lead">
+<a class="version" href="https://github.com/ZincGluxx/drcom-rs/releases/tag/v1.6.1"><i></i> v1.6.1 稳定版 <span>更新日志 ↗</span></a>
+<h1>吉林大学<br><strong>校园网助手</strong></h1>
+<p>接上网线，或连上 JLU.PC。让 DrCom 自动登录、掉线重连，随时查看在线时长和预计余额。</p>
+<div class="cta"><a class="primary" href="#download"><svg><use href="#down"/></svg>下载客户端</a><a href="#guide">快速上手 <span>↓</span></a></div>
+<p class="systems">Windows　 /　 macOS　 /　 Linux</p>
+</div>
+<div class="preview">
+<svg class="plane" viewBox="0 0 190 140" aria-hidden="true"><path d="M4 130C65 127 108 78 68 73S49 145 139 47" stroke-dasharray="5 6"/><path d="M123 33 185 8 157 68 146 45Z" fill="#fafdff"/><path d="M146 45 185 8 139 39 123 33Z" fill="#2860ed"/><path d="m139 39 1 18 6-12" fill="#91baff"/></svg>
+<img id="screen" src="./online.png" alt="连接页示例，显示在线时长、网卡和预计余额" width="892" height="1120">
+<div class="switch" role="group" aria-label="切换客户端演示界面"><button aria-pressed="true" data-screen="online">连接</button><button aria-pressed="false" data-screen="network">网络诊断</button><button aria-pressed="false" data-screen="settings">设置</button></div>
+</div></div></section>
+<section class="wrap block" id="download">
+<div class="heading"><h2>下载客户端</h2><a href="https://github.com/ZincGluxx/drcom-rs/releases/latest">GitHub Releases <svg><use href="#out"/></svg></a></div>
+<p>选择系统和芯片架构。桌面包已包含命令行工具和后台程序。</p>
+<div class="packages">
+<article><h3><svg><use href="#win"/></svg>Windows</h3><p>安装版按向导操作，便携版请完整解压。</p><div class="arch"><b>x64</b><div><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-campus-windows-x86_64-v1.6.1-setup.exe" aria-label="Windows x64 安装版 EXE" title="8.9 MB">安装版 EXE <svg><use href="#down"/></svg></a><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-campus-windows-x86_64-v1.6.1-portable.zip" aria-label="Windows x64 便携 ZIP" title="11.1 MB">便携 ZIP <svg><use href="#down"/></svg></a><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-cli-windows-x86_64-v1.6.1.zip" aria-label="Windows x64 CLI" title="2.3 MB">CLI <svg><use href="#down"/></svg></a></div></div></article>
+<article><h3><svg><use href="#mac"/></svg>macOS</h3><p>按芯片选择。应用采用临时签名，未经 Apple 公证。</p><div class="arch"><b>Apple Silicon</b><div><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-campus-macos-aarch64-v1.6.1.dmg" aria-label="macOS Apple Silicon DMG" title="11.5 MB">DMG <svg><use href="#down"/></svg></a><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-campus-macos-aarch64-v1.6.1.app.tar.gz" aria-label="macOS Apple Silicon APP.TAR.GZ" title="10.8 MB">APP.TAR.GZ <svg><use href="#down"/></svg></a><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-cli-macos-aarch64-v1.6.1.tar.gz" aria-label="macOS Apple Silicon CLI" title="2.4 MB">CLI <svg><use href="#down"/></svg></a></div></div><div class="arch"><b>Intel</b><div><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-campus-macos-x86_64-v1.6.1.dmg" aria-label="macOS Intel DMG" title="12.3 MB">DMG <svg><use href="#down"/></svg></a><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-campus-macos-x86_64-v1.6.1.app.tar.gz" aria-label="macOS Intel APP.TAR.GZ" title="11.5 MB">APP.TAR.GZ <svg><use href="#down"/></svg></a><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-cli-macos-x86_64-v1.6.1.tar.gz" aria-label="macOS Intel CLI" title="2.6 MB">CLI <svg><use href="#down"/></svg></a></div></div></article>
+<article><h3><svg><use href="#linux"/></svg>Linux</h3><p>按发行版选 DEB 或 RPM，也可解压使用。</p><div class="arch"><b>x64</b><div><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-campus_1.6.1_amd64.deb" aria-label="Linux x64 DEB" title="11.2 MB">DEB <svg><use href="#down"/></svg></a><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-campus-1.6.1-1.x86_64.rpm" aria-label="Linux x64 RPM" title="15.0 MB">RPM <svg><use href="#down"/></svg></a><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-campus-linux-x86_64-v1.6.1.tar.gz" aria-label="Linux x64 TAR.GZ" title="15.0 MB">TAR.GZ <svg><use href="#down"/></svg></a><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-cli-linux-x86_64-v1.6.1.tar.gz" aria-label="Linux x64 CLI" title="3.7 MB">CLI <svg><use href="#down"/></svg></a></div></div><div class="arch"><b>ARM64</b><div><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-campus_1.6.1_arm64.deb" aria-label="Linux ARM64 DEB" title="10.8 MB">DEB <svg><use href="#down"/></svg></a><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-campus-1.6.1-1.aarch64.rpm" aria-label="Linux ARM64 RPM" title="14.4 MB">RPM <svg><use href="#down"/></svg></a><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-campus-linux-aarch64-v1.6.1.tar.gz" aria-label="Linux ARM64 TAR.GZ" title="14.3 MB">TAR.GZ <svg><use href="#down"/></svg></a><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/drcom-cli-linux-aarch64-v1.6.1.tar.gz" aria-label="Linux ARM64 CLI" title="3.5 MB">CLI <svg><use href="#down"/></svg></a></div></div></article>
+</div>
+<div class="checks"><span>文件来自 GitHub Releases · v1.6.1</span><a href="https://github.com/ZincGluxx/drcom-rs/releases/download/v1.6.1/SHA256SUMS">SHA-256 校验表 ↗</a></div>
+</section>
+<section class="manual" id="guide"><div class="wrap guide"><div><h2>使用指南</h2><p>第一次用，从这里开始。</p><a href="/posts/jlu-drcom-auth.html">阅读开发手记 ↗</a></div>
+<div class="qa">
+<details open><summary>第一次怎么连接校园网？</summary><p>先接入校园网线或 JLU.PC，打开客户端，在「连接」页输入校园网账号和密码，点击连接。使用自己的电脑时，可以在「设置」中开启自动登录、自动重连。公用电脑上请勿保存密码。</p></details>
+<details><summary>显示已连接，为什么网页打不开？</summary><p>认证成功后，外网仍可能不可用。打开「网络诊断」并点击「一键诊断」，依次查看校园网、IPv4 和 IPv6。检查认证网卡是否选对，以及浏览器代理和 DNS 设置。求助时请使用脱敏报告。</p></details>
+<details><summary>余额为什么标着「预计」？</summary><p>在「网络诊断」中从自助平台导入余额，核对账号后再确认。客户端按照上次记录和扣费规则在本地估算，实际余额以学校自助平台为准。</p></details>
+<details><summary>旧版本如何升级？</summary><p>v1.6.0 起可在「设置 → 软件更新」中检查更新。更早的版本请先正常退出，再下载安装。若 GitHub 暂时无法连接，可稍后重试或手动下载并核对 SHA-256。</p></details>
+<details><summary>账号密码保存在什么地方？</summary><p>选择保存密码时，Windows 使用当前用户的 DPAPI，macOS 使用登录钥匙串，Linux 使用 Secret Service。<a href="https://github.com/ZincGluxx/drcom-rs/blob/main/docs/privacy.md">隐私与诊断说明 ↗</a></p></details>
+</div></div></section>
+</main>
+<footer class="wrap"><div><b>DrCom 校园网助手 · ZincGluxx</b><p>个人开源项目，与吉林大学及 Dr.COM 官方无隶属关系。界面使用模拟数据。</p></div><div><a href="https://github.com/ZincGluxx/drcom-rs/issues">反馈问题 ↗</a><a href="/">返回博客</a></div></footer>
+</body></html>
