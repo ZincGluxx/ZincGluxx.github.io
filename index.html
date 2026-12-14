@@ -6,14 +6,18 @@
   <meta name="theme-color" content="#faf9f6">
   <meta name="description" content="ZincGluxx 的个人博客，记录想法、学习与实践。">
   <title>ZincGluxx · 博客</title>
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css?v=2">
 </head>
-<body>
+<body id="top">
   <div class="page-shell">
     <header class="site-header">
-      <a class="brand" href="/" aria-label="ZincGluxx 博客首页"><span class="brand-mark">Z</span><span>ZincGluxx<span class="brand-dot">.</span></span></a>
-      <nav aria-label="主导航"><a class="nav-link active" href="/" aria-current="page">文章</a><a class="nav-link" href="/drcom/">DrCom</a><a class="nav-link" href="https://github.com/ZincGluxx" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
+      <a class="brand" href="/" aria-label="ZincGluxx 首页"><img src="/favicon.svg?v=2" width="34" height="34" alt="">ZincGluxx</a>
+      <nav aria-label="主导航">
+        <a href="/" aria-current="page">文章</a>
+        <a href="/drcom/">DrCom</a>
+        <a href="https://github.com/ZincGluxx" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
     </header>
 
     <main class="home-layout">
@@ -21,7 +25,8 @@
         <p class="eyebrow">ZINCGLUXX / JOURNAL</p>
         <h1 id="page-title">一些想法，<br><em>一些记录。</em></h1>
         <p class="intro-copy">关于学习、实践与日常思考。把值得记住的事情写下来，慢慢整理成自己的答案。</p>
-        <p class="intro-signature">写于网络的一角 <span aria-hidden="true">↗</span></p>
+        <a class="project-link" href="/drcom/"><img src="/drcom/icon.png" width="24" height="24" alt="">DrCom 校园网助手 <span>→</span></a>
+        <div class="sketch" aria-hidden="true"><svg class="plane" viewBox="0 0 190 140" aria-hidden="true"><path d="M4 130C65 127 108 78 68 73S49 145 139 47" stroke-dasharray="5 6"/><path d="M123 33 185 8 157 68 146 45Z" fill="#fafdff"/><path d="M146 45 185 8 139 39 123 33Z" fill="#2860ed"/><path d="m139 39 1 18 6-12" fill="#91baff"/></svg></div>
       </section>
 
       <section class="posts" aria-labelledby="posts-title">
@@ -30,24 +35,24 @@
           <div class="post-meta"><time datetime="2026-09-18">2026 年 9 月 18 日</time><span class="meta-divider"></span><span>逆向工程</span><span class="meta-divider"></span><span>约 15 分钟</span></div>
           <h3><a href="/posts/jlu-drcom-auth.html">吉林大学校园网认证协议逆向与实现</a></h3>
           <p>Dr.COM 私有协议的四阶段拆解、368～374 字节登录帧的完整解剖，以及把「能认证」做成「是软件」的工程思路。</p>
-          <a class="read-more" href="/posts/jlu-drcom-auth.html" aria-label="阅读《吉林大学校园网认证协议逆向与实现》">阅读文章 <span aria-hidden="true">↗</span></a>
         </article>
         <article class="post-card">
           <div class="post-meta"><time datetime="2026-09-13">2026 年 9 月 13 日</time><span class="meta-divider"></span><span>原理解析</span><span class="meta-divider"></span><span>约 10 分钟</span></div>
           <h3><a href="/posts/oppo-bootloader.html">OPPO Find X8s 与 Pad 5 解锁原理</a></h3>
           <p>内核提权如何通向另一个槽位的 LK？Fastboot 入口与真正解锁又是什么关系？按启动链逐层拆解两份仓库记录。</p>
-          <a class="read-more" href="/posts/oppo-bootloader.html" aria-label="阅读《OPPO Find X8s 与 Pad 5 解锁原理》">阅读文章 <span aria-hidden="true">↗</span></a>
         </article>
         <article class="post-card">
           <div class="post-meta"><time datetime="2026-09-13">2026 年 9 月 13 日</time><span class="meta-divider"></span><span>随笔</span></div>
           <h3><a href="/posts/hello.html">你好，世界。这里是我的博客</a></h3>
           <p>一个新的开始。先留下一篇简短的开场白，之后再把更多想法写进这里。</p>
-          <a class="read-more" href="/posts/hello.html" aria-label="阅读《你好，世界。这里是我的博客》">阅读文章 <span aria-hidden="true">↗</span></a>
         </article>
       </section>
     </main>
 
-    <footer class="site-footer"><span>© 2026 ZincGluxx</span><span>写作，积累，继续向前。</span></footer>
+    <footer class="site-footer">
+      <span>© 2026 ZincGluxx</span>
+      <a href="#top">回到顶部 ↑</a>
+    </footer>
   </div>
 </body>
 </html>
